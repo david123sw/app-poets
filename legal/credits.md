@@ -38,9 +38,7 @@ This app and its backend make use of the following open-source software, with th
 
 本 App 及其服务端使用了以下开源软件，在此一并致谢：
 
-- **Clerk** (ClerkKit / ClerkKitUI) — authentication · 身份验证
 - **OpenCC** (opencc-js) — Traditional/Simplified Chinese conversion · 繁简转换
-- **Hono**, **Drizzle ORM** — backend API · 服务端 API
 
 ---
 

@@ -1,5 +1,5 @@
 ---
-layout: page
+layout: default
 title: Privacy Policy · 隐私政策
 permalink: /legal/privacy/
 ---

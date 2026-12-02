@@ -1,5 +1,5 @@
 ---
-layout: page
+layout: default
 title: Data Sources & Credits · 数据来源与致谢
 permalink: /legal/credits/
 ---

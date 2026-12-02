@@ -1,5 +1,5 @@
 ---
-layout: page
+layout: default
 title: Terms of Service · 服务条款
 permalink: /legal/terms/
 ---

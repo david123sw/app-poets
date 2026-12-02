@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="{{ site.lang | default: 'en' }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page.title %}{{ page.title }} · {{ site.title }}{% else %}{{ site.title }}{% endif %}</title>
+  <meta name="description" content="{{ page.description | default: site.description }}">
+  <link rel="icon" type="image/png" href="{{ '/assets/logo.png' | relative_url }}">
+  <style>
+    :root {
+      --ink: #1b1f24;
+      --muted: #6b7280;
+      --line: #e6e8eb;
+      --accent: #b13b2e;   /* 赭红，与 App 主题一致 */
+      --bg: #ffffff;
+      --maxw: 720px;
+    }
+    * { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font: 16px/1.7 -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC",
+            "Hiragino Sans GB", "Microsoft YaHei", Roboto, Helvetica, Arial, sans-serif;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    .site-header {
+      border-bottom: 1px solid var(--line);
+      background: #fff;
+    }
+    .site-header .wrap {
+      max-width: var(--maxw);
+      margin: 0 auto;
+      padding: 18px 20px;
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+    .brand { display: flex; align-items: center; gap: 12px; }
+    .brand img { width: 40px; height: 40px; border-radius: 9px; display: block; }
+    .brand .name { font-size: 18px; font-weight: 700; color: var(--ink); letter-spacing: -0.01em; }
+    .nav { margin-left: auto; display: flex; gap: 20px; font-size: 14px; }
+    .nav a { color: var(--muted); }
+    .nav a:hover { color: var(--ink); text-decoration: none; }
+
+    main { max-width: var(--maxw); margin: 0 auto; padding: 40px 20px 64px; }
+    main h1 { font-size: 30px; line-height: 1.25; letter-spacing: -0.02em; margin: 0 0 8px; }
+    main h2 { font-size: 20px; margin: 34px 0 10px; letter-spacing: -0.01em; }
+    main hr { border: 0; border-top: 1px solid var(--line); margin: 28px 0; }
+    main em { color: var(--muted); font-style: normal; }
+    main p, main li { color: #34383d; }
+
+    .site-footer {
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-size: 13px;
+    }
+    .site-footer .wrap {
+      max-width: var(--maxw);
+      margin: 0 auto;
+      padding: 24px 20px 40px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px 18px;
+    }
+    .site-footer a { color: var(--muted); }
+    .site-footer a:hover { color: var(--ink); text-decoration: none; }
+    .site-footer .spacer { margin-left: auto; }
+
+    @media (max-width: 560px) {
+      .nav { gap: 14px; font-size: 13px; }
+      .brand .name { font-size: 16px; }
+      main h1 { font-size: 25px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="{{ '/' | relative_url }}">
+        <img src="{{ '/assets/logo.png' | relative_url }}" alt="{{ site.title }} logo">
+        <span class="name">{{ site.title }}</span>
+      </a>
+      <nav class="nav">
+        <a href="{{ '/legal/privacy/' | relative_url }}">Privacy</a>
+        <a href="{{ '/legal/terms/' | relative_url }}">Terms</a>
+        <a href="{{ '/legal/credits/' | relative_url }}">Credits</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    {{ content }}
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>© {{ 'now' | date: "%Y" }} Gotomars</span>
+      <span class="spacer"></span>
+      <a href="{{ '/legal/privacy/' | relative_url }}">Privacy Policy</a>
+      <a href="{{ '/legal/terms/' | relative_url }}">Terms of Service</a>
+      <a href="{{ '/legal/credits/' | relative_url }}">Credits</a>
+    </div>
+  </footer>
+</body>
+</html>

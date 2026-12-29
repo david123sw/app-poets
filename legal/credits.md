@@ -32,6 +32,14 @@ Because the source data originates from public, internet-collected materials, in
 
 ---
 
+## AI-Generated Voices · AI 合成语音
+
+Poem recitations in this app are AI-generated, not human recordings. They are produced with **Microsoft Azure AI Speech** and may contain mispronunciations. Pinyin is also generated automatically and corrected where we find errors. Both follow modern Standard Mandarin; corrections are welcome.
+
+本 App 的诗词朗诵为 AI 合成语音，并非真人录音，由 **Microsoft Azure AI Speech** 生成，可能存在误读。拼音同样为自动生成，并对已发现的错误加以修正。两者均采用现代普通话读音，欢迎指正。
+
+---
+
 ## Open-Source Components · 开源组件
 
 This app and its backend make use of the following open-source software, with thanks to their authors:
@@ -39,6 +47,7 @@ This app and its backend make use of the following open-source software, with th
 本 App 及其服务端使用了以下开源软件，在此一并致谢：
 
 - **OpenCC** (opencc-js) — Traditional/Simplified Chinese conversion · 繁简转换
+- **pinyin-pro** (MIT License) — Pinyin annotation · 汉字注音
 
 ---
 

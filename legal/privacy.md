@@ -30,6 +30,10 @@ This app uses Clerk (clerk.com) for authentication. Clerk's own privacy policy g
 
 本 App 使用 Clerk（clerk.com）进行身份验证，认证凭据的处理受 Clerk 自身隐私政策约束。我们不集成任何第三方广告或数据追踪 SDK。
 
+**Poem recitation · 诗词朗诵** — Recitations are AI-generated voices produced with Microsoft Azure AI Speech. To create the audio, our server sends Microsoft only the text of the poem and pronunciation hints. Your account information, favorites, notes, and recitation progress are never sent. The generated audio is stored on our server and streamed to the app. Recitation does not use your microphone or record your voice.
+
+朗诵为 AI 合成语音，由 Microsoft Azure AI Speech 生成。生成音频时，我们的服务器仅向 Microsoft 发送诗词文本及读音标注，不会发送您的账户信息、收藏、笔记或背诵进度。生成的音频保存在我们的服务器上，并以流媒体方式在 App 内播放。朗诵功能不使用麦克风，也不会录制您的声音。
+
 ---
 
 ## Minors · 未成年人

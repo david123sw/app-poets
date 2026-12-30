@@ -14,9 +14,7 @@ The poetry texts in Chinese Poets are classical Chinese literary works in the pu
 
 本 App 中的诗词文本均为公有领域的中国古典文学作品。其中全文语料的很大一部分来自开源项目 **chinese-poetry**：
 
-- **chinese-poetry / chinese-poetry** — [github.com/chinese-poetry/chinese-poetry](https://github.com/chinese-poetry/chinese-poetry)
-  - Licensed under the **MIT License**. · 采用 **MIT 协议** 开源。
-  - Per the project's own statement, its data is collected from the internet and may contain errors, variants, or attribution differences. · 根据该项目自身声明，其数据采集自互联网，可能存在错误、异文或作者归属差异。
+- Per the project's own statement, its data is collected from the internet and may contain errors, variants, or attribution differences. · 根据该项目自身声明，其数据采集自互联网，可能存在错误、异文或作者归属差异。
 
 We gratefully acknowledge the maintainers and contributors of chinese-poetry for making this corpus openly available.
 
@@ -44,7 +42,7 @@ Poem recitations in this app are AI-generated, not human recordings. They are pr
 
 This app and its backend make use of the following open-source software, with thanks to their authors:
 
-本 App 及其服务端使用了以下开源软件，在此一并致谢：
+本 App 使用了以下开源软件，在此一并致谢：
 
 - **OpenCC** (opencc-js) — Traditional/Simplified Chinese conversion · 繁简转换
 - **pinyin-pro** (MIT License) — Pinyin annotation · 汉字注音
@@ -55,4 +53,4 @@ This app and its backend make use of the following open-source software, with th
 
 To report a content error or a licensing concern, please contact us at [support@gotomars.app](mailto:support@gotomars.app).
 
-如需反馈内容错误或版权问题，请发送邮件至 [support@gotomars.app](mailto:support@gotomars.app) 联系我们。
+如需反馈内容错误，请发送邮件至 [support@gotomars.app](mailto:support@gotomars.app) 联系我们。
